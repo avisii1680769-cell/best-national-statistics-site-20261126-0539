@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nippon Numbers — Japan National Statistics Atlas</title>
+<meta name="description" content="A working atlas of Japan's national statistics: population, economy, labour, prices, trade, health and regions, with every figure sourced and dated.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">JP</span>
+      <span class="brand-text"><strong>Nippon Numbers</strong><span>Japan National Statistics Atlas</span></span>
+    </a>
+    <nav class="mainnav" aria-label="Sections">
+      <a href="#/" data-route="">Overview</a>
+      <a href="#/population" data-route="population">Population</a>
+      <a href="#/economy" data-route="economy">Economy</a>
+      <a href="#/labour" data-route="labour">Labour</a>
+      <a href="#/prices" data-route="prices">Prices</a>
+      <a href="#/trade" data-route="trade">Trade</a>
+      <a href="#/health" data-route="health">Health</a>
+      <a href="#/regions" data-route="regions">Regions</a>
+      <a href="#/method" data-route="method">Method</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="view" aria-live="polite"></main>
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>Nippon Numbers</strong> is an independent statistics atlas. Figures are rounded and dated; each section names its source and year. It is not the Statistics Bureau of Japan and is not affiliated with any government agency.</p>
+    <p>All figures on this site are compiled from the sources listed on the <a href="#/method">Method page</a>. No data leaves your browser: the site works fully offline.</p>
+  </div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
